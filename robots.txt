@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phpdeals.github.io/bettix-self-hosted-sportsbook-software-with-live-odds-php-script/sitemap.xml
